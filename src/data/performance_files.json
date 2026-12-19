@@ -42,7 +42,8 @@
     "performance_ske48_2023.json",
     "performance_ske48_2024.json",
     "performance_ske48_2025.json",
-    "performance_ske48_2026.json"
+    "performance_ske48_2026.json",
+    "performance_ske48_2027.json"
   ],
   "NMB48": [
     "performance_nmb48_2011.json",
@@ -60,7 +61,8 @@
     "performance_nmb48_2023.json",
     "performance_nmb48_2024.json",
     "performance_nmb48_2025.json",
-    "performance_nmb48_2026.json"
+    "performance_nmb48_2026.json",
+    "performance_nmb48_2027.json"
   ],
   "HKT48": [
     "performance_hkt48_2011.json",
@@ -91,7 +93,8 @@
     "performance_ngt48_2023.json",
     "performance_ngt48_2024.json",
     "performance_ngt48_2025.json",
-    "performance_ngt48_2026.json"
+    "performance_ngt48_2026.json",
+    "performance_ngt48_2027.json"
   ],
   "STU48": [
     "performance_stu48_2017.json",
@@ -103,9 +106,9 @@
     "performance_stu48_2023.json",
     "performance_stu48_2024.json",
     "performance_stu48_2025.json",
-    "performance_stu48_2026.json"
+    "performance_stu48_2026.json",
+    "performance_stu48_2027.json"
   ],
-
   "AKB48 卒業生": [
     "performance_akb48_2005.json",
     "performance_akb48_2006.json",
@@ -149,7 +152,8 @@
     "performance_ske48_2023.json",
     "performance_ske48_2024.json",
     "performance_ske48_2025.json",
-    "performance_ske48_2026.json"
+    "performance_ske48_2026.json",
+    "performance_ske48_2027.json"
   ],
   "NMB48 卒業生": [
     "performance_nmb48_2011.json",
@@ -167,7 +171,8 @@
     "performance_nmb48_2023.json",
     "performance_nmb48_2024.json",
     "performance_nmb48_2025.json",
-    "performance_nmb48_2026.json"
+    "performance_nmb48_2026.json",
+    "performance_nmb48_2027.json"
   ],
   "HKT48 卒業生": [
     "performance_hkt48_2011.json",
@@ -198,7 +203,8 @@
     "performance_ngt48_2023.json",
     "performance_ngt48_2024.json",
     "performance_ngt48_2025.json",
-    "performance_ngt48_2026.json"
+    "performance_ngt48_2026.json",
+    "performance_ngt48_2027.json"
   ],
   "STU48 卒業生": [
     "performance_stu48_2017.json",
@@ -210,6 +216,7 @@
     "performance_stu48_2023.json",
     "performance_stu48_2024.json",
     "performance_stu48_2025.json",
-    "performance_stu48_2026.json"
+    "performance_stu48_2026.json",
+    "performance_stu48_2027.json"
   ]
 }
